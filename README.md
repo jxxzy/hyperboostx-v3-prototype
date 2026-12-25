@@ -28,7 +28,7 @@ Dibuat sebagai spesifikasi UI/UX V3 terbaru yang mempertahankan keterlacakan nam
 - Repo V1–V2: https://github.com/jxxzy/HyperBoostX
 - Action Map V2: https://github.com/jxxzy/HyperBoostX/blob/main/docs/UI_ACTION_MAP_v2.10.0.md
 - Feature Truth Matrix V2: https://github.com/jxxzy/HyperBoostX/blob/main/docs/FEATURE_TRUTH_MATRIX_v2.10.0.md
-- Prototipe awal V3: https://github.com/NEXORAID-ID/hyperboostx-v3-prototype
+- Prototipe awal V3: https://github.com/jxxzy/hyperboostx-v3-prototype
 
 Dokumentasi V2 menyebut **73 menu dan 606 aksi**. Keduanya adalah *source reference*, bukan hasil verifikasi runtime dari prototipe baru. `catalog.json` hanya memuat pemetaan tingkat menu, bukan 606 ActionId/endpoint historis. Untuk menjaga parity sesungguhnya, developer harus mengimpor, memetakan, mengimplementasikan, dan menguji tiap aksi V2, termasuk fungsi dari V1 yang tidak terwadahi pada V2 akhir.
 
