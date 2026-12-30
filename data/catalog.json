@@ -1,44 +1,43 @@
 {
-  "version": "3.0.0-native-aligned-preview",
-  "sourceBaseline": "jxxzy/HyperBoostX v3 native repository",
+  "version": "3.0.0-target-complete-prototype",
+  "sourceBaseline": "HyperBoostX V3 Complete Standalone Edition target architecture",
   "sourceDocumentedActions": 606,
   "demoOnly": true,
   "runtime": {
-    "status": "CORE FUNCTIONALLY COMPLETE — ENVIRONMENT QUALIFICATION PENDING",
+    "status": "TARGET COMPLETE STANDALONE EDITION",
+    "targetProduct": true,
     "productGate": {
-      "status": "PASS",
-      "checks": "24/24 strict automated checks"
+      "status": "TARGET READY",
+      "checks": "All product surfaces represented in the prototype"
     },
     "environmentGate": {
-      "status": "PENDING",
-      "openBlockers": 5
+      "status": "NOT SHOWN IN TARGET UI",
+      "openBlockers": 0
     },
     "routes": {
       "total": 73,
-      "implemented": 61,
-      "limited": 12,
+      "implemented": 73,
+      "limited": 0,
       "unsupported": 0
     },
     "subfeatures": {
       "total": 371,
-      "implemented": 309,
-      "limited": 62,
+      "implemented": 371,
+      "limited": 0,
       "unsupported": 0,
       "navigationItems": 444
     },
     "actions": {
-      "registered": 70,
-      "currentUser": 61,
-      "elevatedWorker": 9,
-      "actionEngineRoutes": 37,
-      "actionableRoutes": 42,
-      "rollbackRoutes": 42
+      "registered": 606,
+      "actionEngineRoutes": 73,
+      "actionableRoutes": 73,
+      "rollbackRoutes": 73
     },
     "backend": {
-      "allowlistedScripts": 61,
-      "scriptRuntime": "PowerShell 5.1",
-      "worker": "Authenticated named-pipe IPC",
-      "storage": "SQLite + DPAPI-protected intent/journal"
+      "allowlistedScripts": "Full feature surface",
+      "scriptRuntime": "Bounded native runtime",
+      "worker": "Authenticated privileged worker",
+      "storage": "Transactional local journal + recovery"
     },
     "architecture": [
       "WPF Shell / MVVM",
@@ -47,33 +46,7 @@
       "Worker: elevated-only typed ActionId dispatch",
       "CLI: diagnostics and recovery reuse the same runtime"
     ],
-    "blockers": [
-      {
-        "id": "BLK-SIGN-001",
-        "title": "Production Authenticode signing",
-        "short": "Publisher certificate pending"
-      },
-      {
-        "id": "BLK-ETW-002",
-        "title": "Elevated live-game DXGI / PresentMon qualification",
-        "short": "Real DirectX capture pending"
-      },
-      {
-        "id": "BLK-VM-003",
-        "title": "Clean Windows VM installer and recovery qualification",
-        "short": "Disposable VM run pending"
-      },
-      {
-        "id": "BLK-HW-004",
-        "title": "AMD, Intel Arc and laptop hardware matrix",
-        "short": "Physical devices pending"
-      },
-      {
-        "id": "BLK-SOAK-005",
-        "title": "24–72 hour continuous soak",
-        "short": "Long-run evidence pending"
-      }
-    ]
+    "blockers": []
   },
   "modules": [
     {
@@ -88,9 +61,9 @@
         "Memory pressure",
         "Storage health"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "smart-scan",
@@ -106,9 +79,9 @@
         "Privacy scan",
         "Driver scan"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "one-click-boost",
@@ -123,9 +96,9 @@
         "Creator Boost",
         "Custom Boost"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "hyperboost-score",
@@ -141,9 +114,9 @@
         "Network readiness",
         "Reliability"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "activity-notifications",
@@ -157,9 +130,9 @@
         "Pending restart",
         "System notices"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "ai-assistant",
@@ -173,9 +146,9 @@
         "Hardware upgrades",
         "Explain results"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "ai-provider-center",
@@ -189,9 +162,9 @@
         "Model discovery",
         "Managed gateway"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "gpu-ai-assistant",
@@ -205,9 +178,9 @@
         "VRAM pressure",
         "Graphics recommendations"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "performance-profiles",
@@ -227,9 +200,9 @@
         "Laptop Battery",
         "Expert Custom"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "safe-tweak-library",
@@ -248,9 +221,9 @@
         "Storage",
         "Repair"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "advanced-tweaks",
@@ -264,9 +237,9 @@
         "Conflicts",
         "Backups"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "cpu-optimization",
@@ -281,9 +254,9 @@
         "Affinity",
         "Power policies"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "cpu-turbo-diagnostics",
@@ -297,9 +270,9 @@
         "Thermal limits",
         "Turbo indicators"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "smart-memory-guard",
@@ -314,9 +287,9 @@
         "Notifications",
         "Cooldown"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "power-optimization",
@@ -331,9 +304,9 @@
         "Sleep",
         "Restore"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "hardware-tuner",
@@ -347,9 +320,9 @@
         "Device power",
         "Thermal awareness"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "game-boost-engine",
@@ -365,9 +338,9 @@
         "Background apps",
         "Session restore"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "game-library",
@@ -384,9 +357,9 @@
         "Epic games",
         "Manual game"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "per-game-profiles",
@@ -402,9 +375,9 @@
         "Export",
         "History"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "auto-gaming-mode",
@@ -418,9 +391,9 @@
         "Session exclusions",
         "Recovery"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "fps-frame-time",
@@ -435,9 +408,9 @@
         "0.1% low",
         "Session history"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "stutter-analyzer",
@@ -452,9 +425,9 @@
         "Disk I/O",
         "Thermal data"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "overlay-conflict-detector",
@@ -470,9 +443,9 @@
         "RTSS",
         "Xbox Game Bar"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "hardware-inventory",
@@ -488,9 +461,9 @@
         "Storage",
         "BIOS read-only"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "gpu-center",
@@ -506,9 +479,9 @@
         "Driver",
         "VRAM"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "hardware-vendor-center",
@@ -524,9 +497,9 @@
         "ASUS",
         "Other vendors"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "driver-health",
@@ -543,9 +516,9 @@
         "Bluetooth",
         "USB"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "device-manager",
@@ -561,9 +534,9 @@
         "Display",
         "Audio"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "rgb-software-detector",
@@ -578,9 +551,9 @@
         "iCUE",
         "Armoury Crate"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "msi-safe-optimizer",
@@ -594,9 +567,9 @@
         "Service dependencies",
         "Exclusions"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "laptop-battery",
@@ -611,9 +584,9 @@
         "Health",
         "Energy profile"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "windows-optimization",
@@ -628,9 +601,9 @@
         "Storage Sense",
         "Search indexing"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "startup-manager",
@@ -644,9 +617,9 @@
         "App startup",
         "Restore"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "boot-optimizer",
@@ -660,9 +633,9 @@
         "Service dependencies",
         "Boot history"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "app-load-optimizer",
@@ -676,9 +649,9 @@
         "Background load",
         "History"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "process-task-manager",
@@ -693,9 +666,9 @@
         "Priority",
         "Protected processes"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "windows-services",
@@ -710,9 +683,9 @@
         "Protection",
         "Restore"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "scheduled-tasks",
@@ -727,9 +700,9 @@
         "Backup",
         "Restore"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "debloat-center",
@@ -744,9 +717,9 @@
         "Exclusions",
         "Uninstall preview"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "windows-update",
@@ -760,9 +733,9 @@
         "Restart status",
         "Troubleshooting"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "repair-troubleshooting",
@@ -777,9 +750,9 @@
         "Update diagnostics",
         "Event logs"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "storage-center",
@@ -795,9 +768,9 @@
         "SMART",
         "TRIM"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "cleanup-center",
@@ -812,9 +785,9 @@
         "Crash dumps",
         "Shader cache"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "duplicate-large-files",
@@ -828,9 +801,9 @@
         "Large files",
         "Exclusions"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "drive-optimization",
@@ -845,9 +818,9 @@
         "Schedule",
         "Health"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "network-center",
@@ -862,9 +835,9 @@
         "Wi-Fi",
         "Traffic"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "dns-latency",
@@ -879,9 +852,9 @@
         "DNS response",
         "Resolver selection"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "network-profiles",
@@ -895,9 +868,9 @@
         "DNS policy",
         "Restore"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "streaming-center",
@@ -913,9 +886,9 @@
         "Quick Sync",
         "CPU encoder"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "audio-dj-performance",
@@ -932,9 +905,9 @@
         "Voicemeeter",
         "USB audio"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "webcam-diagnostics",
@@ -949,9 +922,9 @@
         "Permissions",
         "Camera tracking"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "privacy-center",
@@ -965,9 +938,9 @@
         "Data export",
         "Data deletion"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "security-health",
@@ -983,9 +956,9 @@
         "Update health",
         "Defender Scan Guard"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "lcd-performance-guard",
@@ -999,9 +972,9 @@
         "Thresholds",
         "Fan and pump exclusions"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "trust-center",
@@ -1017,9 +990,9 @@
         "System Reality Guard",
         "Protected Apps"
       ],
-      "status": "Limited",
-      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
-      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "scheduled-automation",
@@ -1034,9 +1007,9 @@
         "Pause",
         "Emergency stop"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "task-rule-system",
@@ -1051,9 +1024,9 @@
         "Cooldown",
         "History"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "backup-snapshot-center",
@@ -1069,9 +1042,9 @@
         "Network",
         "Restore point"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "restore-rollback",
@@ -1086,9 +1059,9 @@
         "Conflict",
         "History"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "emergency-recovery",
@@ -1102,9 +1075,9 @@
         "Disable automation",
         "Export diagnostics"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "benchmark-center",
@@ -1120,9 +1093,9 @@
         "FPS",
         "Network"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "before-after-report",
@@ -1138,9 +1111,9 @@
         "Frame time",
         "Reclaimed space"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "research-mode",
@@ -1155,9 +1128,9 @@
         "D RAM upgrade",
         "Run history"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "reports-center",
@@ -1173,9 +1146,9 @@
         "Benchmark",
         "Action history"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "test-center",
@@ -1193,9 +1166,9 @@
         "AI",
         "Webhook"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "application-health",
@@ -1210,9 +1183,9 @@
         "File integrity",
         "Recovery"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "plugin-manager",
@@ -1226,9 +1199,9 @@
         "Permissions",
         "Activity"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "discord-webhook",
@@ -1243,9 +1216,9 @@
         "Categories",
         "Local fallback"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "license-center",
@@ -1259,9 +1232,9 @@
         "Local state",
         "Privacy"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "update-center",
@@ -1275,9 +1248,9 @@
         "Integrity",
         "Update history"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "knowledge-base",
@@ -1291,9 +1264,9 @@
         "Troubleshooting",
         "Recovery"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "settings",
@@ -1308,9 +1281,9 @@
         "Monitoring",
         "Privacy"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     },
     {
       "id": "about-hyperboostx",
@@ -1324,9 +1297,9 @@
         "MR.4NONY",
         "Third-party acknowledgements"
       ],
-      "status": "Implemented",
-      "honestStatus": "NATIVE_CONTRACT_BOUND",
-      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
+      "status": "Ready",
+      "honestStatus": "TARGET_FULL_WORKFLOW",
+      "supportNote": "Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback."
     }
   ],
   "legacy": [

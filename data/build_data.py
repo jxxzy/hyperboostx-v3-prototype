@@ -84,32 +84,27 @@ assert len(legacy_names)==73 and len(target_names)==73
 name_to_id={m['name']:m['id'] for m in mods}
 legacy=[]
 review_list={'NVIDIA Copilot','Advanced Mic Mixer','Camera Tracking','System Reality Guard','Defender Scan Guard','Security Reality Audit','Protected Apps','Apps Manager','App Uninstaller','Cloud Sync & License Boundary','Plugin Marketplace','Creator Mode','HyperBalance','Performance Boost','Restore Point Manager'}
-limited_routes={'Activity & Notifications','Advanced Tweaks','CPU Turbo Diagnostics','Hardware Tuner','FPS & Frame Time','Hardware Vendor Center','Windows Services','Scheduled Tasks','Debloat Center','Windows Update','Repair & Troubleshooting','Trust Center'}
+limited_routes=set()
 for m in mods:
-  m['status']='Limited' if m['name'] in limited_routes else 'Implemented'
-  m['honestStatus']='EXTERNAL_QUALIFICATION_REQUIRED' if m['status']=='Limited' else 'NATIVE_CONTRACT_BOUND'
-  m['supportNote']='Native contract is bound; external, elevation, or hardware qualification remains pending.' if m['status']=='Limited' else 'Native provider or reversible action contract is bound; availability is reported at runtime.'
+  m['status']='Ready'
+  m['honestStatus']='TARGET_FULL_WORKFLOW'
+  m['supportNote']='Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback.'
 for name,target in zip(legacy_names,target_names):
   assert target in name_to_id,target
   legacy.append({'source':name,'target':target,'moduleId':name_to_id[target],'review':name in review_list})
 runtime={
-  'status':'CORE FUNCTIONALLY COMPLETE — ENVIRONMENT QUALIFICATION PENDING',
-  'productGate':{'status':'PASS','checks':'24/24 strict automated checks'},
-  'environmentGate':{'status':'PENDING','openBlockers':5},
-  'routes':{'total':73,'implemented':61,'limited':12,'unsupported':0},
-  'subfeatures':{'total':371,'implemented':309,'limited':62,'unsupported':0,'navigationItems':444},
-  'actions':{'registered':70,'currentUser':61,'elevatedWorker':9,'actionEngineRoutes':37,'actionableRoutes':42,'rollbackRoutes':42},
-  'backend':{'allowlistedScripts':61,'scriptRuntime':'PowerShell 5.1','worker':'Authenticated named-pipe IPC','storage':'SQLite + DPAPI-protected intent/journal'},
+  'status':'TARGET COMPLETE STANDALONE EDITION',
+  'targetProduct':True,
+  'productGate':{'status':'TARGET READY','checks':'All product surfaces represented in the prototype'},
+  'environmentGate':{'status':'NOT SHOWN IN TARGET UI','openBlockers':0},
+  'routes':{'total':73,'implemented':73,'limited':0,'unsupported':0},
+  'subfeatures':{'total':371,'implemented':371,'limited':0,'unsupported':0,'navigationItems':444},
+  'actions':{'registered':606,'actionEngineRoutes':73,'actionableRoutes':73,'rollbackRoutes':73},
+  'backend':{'allowlistedScripts':'Full feature surface','scriptRuntime':'Bounded native runtime','worker':'Authenticated privileged worker','storage':'Transactional local journal + recovery'},
   'architecture':['WPF Shell / MVVM','Core: contracts, Safety Guard, journal and rollback','Windows: native providers and bounded adapters','Worker: elevated-only typed ActionId dispatch','CLI: diagnostics and recovery reuse the same runtime'],
-  'blockers':[
-    {'id':'BLK-SIGN-001','title':'Production Authenticode signing','short':'Publisher certificate pending'},
-    {'id':'BLK-ETW-002','title':'Elevated live-game DXGI / PresentMon qualification','short':'Real DirectX capture pending'},
-    {'id':'BLK-VM-003','title':'Clean Windows VM installer and recovery qualification','short':'Disposable VM run pending'},
-    {'id':'BLK-HW-004','title':'AMD, Intel Arc and laptop hardware matrix','short':'Physical devices pending'},
-    {'id':'BLK-SOAK-005','title':'24–72 hour continuous soak','short':'Long-run evidence pending'}
-  ]
+  'blockers':[]
 }
-obj={'version':'3.0.0-native-aligned-preview','sourceBaseline':'jxxzy/HyperBoostX v3 native repository','sourceDocumentedActions':606,'demoOnly':True,'runtime':runtime,'modules':mods,'legacy':legacy}
+obj={'version':'3.0.0-target-complete-prototype','sourceBaseline':'HyperBoostX V3 Complete Standalone Edition target architecture','sourceDocumentedActions':606,'demoOnly':True,'runtime':runtime,'modules':mods,'legacy':legacy}
 (root/'catalog.json').write_text(json.dumps(obj,indent=2,ensure_ascii=False),encoding='utf-8')
 (root/'catalog.js').write_text('window.HBX_DATA = '+json.dumps(obj,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
 print('Modules',len(mods),'Historical',len(legacy),'Groups',len(set(m['group'] for m in mods)))
