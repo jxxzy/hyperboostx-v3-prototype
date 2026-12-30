@@ -8,7 +8,7 @@ Target product surface:
 
 - 73 modul lengkap dalam 14 kelompok navigasi.
 - 371 capability dan 444 navigation items.
-- 606 legacy actions sebagai referensi parity V1–V2.
+- 73 workflow lengkap dengan jalur pemulihan yang jelas.
 - Semua workflow menggunakan preview, consent, backup, verify, dan rollback.
 
 ## Open & deploy
@@ -21,23 +21,13 @@ Target product surface:
 ## Isi prototype
 
 - 73 modul V3 dikelompokkan dalam 14 kelompok navigasi.
-- 73 nama menu V2 dari `docs/UI_ACTION_MAP_v2.10.0.md` dipetakan secara eksplisit ke modul V3 lewat `data/catalog.json`.
-- Tombol fitur membuka feature contract, lifecycle action, dan Safety Guard flow; tidak mengubah PC dari browser.
-- Katalog fitur dapat dicari dengan Ctrl+K / ⌘K; pencarian juga mengindeks nama menu V2.
+- Tombol fitur membuka product contract, lifecycle action, dan Safety Guard flow; tidak mengubah PC dari browser.
+- Katalog fitur dapat dicari dengan Ctrl+K / ⌘K.
 - Dark/light mode, favorit, draft profil, daftar game demo, skenario contoh, catatan aksi simulasi, serta ekspor JSON.
 - Dashboard menampilkan target product experience: telemetry preview, Health Score, command center, architecture surfaces, dan complete feature map.
 - Simulasi alur approve dan kriteria Safety Guard. AI Assistant menggunakan jawaban aturan sederhana lokal dan tidak terhubung ke model AI.
 - Research Mode A/B/C/D mempertahankan skema penelitian satu PC, tanpa mengarang hasil.
 - Responsif untuk desktop dan mobile; tidak memerlukan library online.
-
-## Sumber historis
-
-- Repo V1–V2: https://github.com/jxxzy/HyperBoostX
-- Action Map V2: https://github.com/jxxzy/HyperBoostX/blob/main/docs/UI_ACTION_MAP_v2.10.0.md
-- Feature Truth Matrix V2: https://github.com/jxxzy/HyperBoostX/blob/main/docs/FEATURE_TRUTH_MATRIX_v2.10.0.md
-- Prototipe awal V3: https://github.com/jxxzy/hyperboostx-v3-prototype
-
-Dokumentasi V2 menyebut **73 menu dan 606 aksi**. Keduanya adalah *source reference*, bukan hasil verifikasi runtime dari prototipe baru. `catalog.json` hanya memuat pemetaan tingkat menu, bukan 606 ActionId/endpoint historis. Untuk menjaga parity sesungguhnya, developer harus mengimpor, memetakan, mengimplementasikan, dan menguji tiap aksi V2, termasuk fungsi dari V1 yang tidak terwadahi pada V2 akhir.
 
 ## Arsitektur yang harus dikerjakan Antigravity
 
@@ -53,7 +43,7 @@ Dokumentasi V2 menyebut **73 menu dan 606 aksi**. Keduanya adalah *source refere
 - `index.html` — app shell HTML.
 - `assets/styles.css` — design system, dark/light, desktop/mobile.
 - `assets/app.js` — route engine, state, modal, command search, demo features.
-- `data/catalog.json` — readable route catalog, target product metadata, dan crosswalk historis.
+- `data/catalog.json` — readable route catalog dan target product metadata.
 - `data/catalog.js` — bentuk inline/global katalog, agar dapat dibuka via `file://`.
 - `data/build_data.py` — sumber katalog dan generator file data.
 - `tests/validate.mjs` — uji integritas dasar katalog.

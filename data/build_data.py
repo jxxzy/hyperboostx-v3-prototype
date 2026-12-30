@@ -17,7 +17,7 @@ OPTIMIZATION|Smart Memory Guard|Lindungi aplikasi penting saat memori sedang ter
 OPTIMIZATION|Power Optimization|Lihat dan pratinjau konfigurasi daya Windows AC/DC|apply|Current plan;Plan inventory;Processor policy;Sleep;Restore
 OPTIMIZATION|Hardware Tuner|Kontrol kebijakan OS yang benar-benar didukung perangkat|scan|CPU policy;GPU preference;Device power;Thermal awareness
 GAMING|Game Boost Engine|Gabungkan kesiapan game, profil, dan pemulihan sesi|apply|CPU pressure;VRAM;Network;Overlay;Background apps;Session restore
-GAMING|Game Library|Kelola game terpasang dan path eksekusi yang dipilih sendiri|profile|GTA V Legacy;GTA V Enhanced;FiveM;Roblox;Steam;Epic games;Manual game
+GAMING|Game Library|Kelola game terpasang dan path eksekusi yang dipilih sendiri|profile|GTA V;GTA V Enhanced;FiveM;Roblox;Steam;Epic games;Manual game
 GAMING|Per-Game Profiles|Kelola profil per-game yang dapat dikembalikan|profile|Auto apply;Auto restore;Profile editor;Import;Export;History
 GAMING|Auto Gaming Mode|Jadwalkan profil aman berdasarkan lifecycle game|settings|Game detection;Profile conflict;Session exclusions;Recovery
 GAMING|FPS & Frame Time|Catat data frame jika API pengukuran tersedia|scan|Average FPS;Frame time;1% low;0.1% low;Session history
@@ -49,8 +49,8 @@ NETWORK|Network Center|Diagnostik adaptor, konfigurasi, dan traffic|scan|Adapter
 NETWORK|DNS & Latency|Ukur latensi dan kualitas resolver tanpa klaim palsu|scan|Ping;Jitter;Loss;DNS response;Resolver selection
 NETWORK|Network Profiles|Profil jaringan dengan preview dan rollback|apply|Balanced;Gaming diagnostics;DNS policy;Restore
 CREATOR|Streaming Center|Kesiapan OBS, encoding, dan konflik streaming|scan|OBS;Streamlabs;NVENC;AMF;Quick Sync;CPU encoder
-CREATOR|Audio & DJ Performance|Diagnostik DJ dan mikrofon, preservasi mixer V1–V2|scan|Rekordbox;Ableton;FL Studio;Serato;Advanced Mic Mixer;Voicemeeter;USB audio
-CREATOR|Webcam Diagnostics|Pemeriksaan webcam serta camera tracking lama|scan|Webcam inventory;Microphones;Driver status;Permissions;Camera tracking
+CREATOR|Audio & DJ Performance|Diagnostik DJ dan mikrofon dengan kontrol mixer|scan|Rekordbox;Ableton;FL Studio;Serato;Advanced Mic Mixer;Voicemeeter;USB audio
+CREATOR|Webcam Diagnostics|Pemeriksaan webcam serta camera tracking|scan|Webcam inventory;Microphones;Driver status;Permissions;Camera tracking
 PRIVACY & SECURITY|Privacy Center|Privasi lokal dan persetujuan data|settings|Telemetry preferences;App permissions;Data export;Data deletion
 PRIVACY & SECURITY|Security Health|Pemeriksaan Defender, firewall, dan proteksi sistem|scan|Defender;Firewall;UAC;Secure Boot;Update health;Defender Scan Guard
 PRIVACY & SECURITY|LCD Performance Guard|Lindungi servis display, fan, dan pompa pendingin|settings|Monitor only;Gaming guard;Thresholds;Fan and pump exclusions
@@ -78,33 +78,24 @@ for line in catalog.splitlines():
   g,n,d,k,f=line.split('|');mods.append({'id':re.sub(r'[^a-z0-9]+','-',n.lower()).strip('-'),'group':g,'name':n,'description':d,'kind':k,'features':f.split(';')})
 assert len(mods)==73, f'Expected 73, got {len(mods)}'
 assert len(set(x['id'] for x in mods))==73
-legacy_names='''Dashboard|Smart Scan|HyperBoost Score|AI Performance Advisor|AI Center|NVIDIA Copilot|One Click Boost|Auto Gaming Mode|Performance Boost|CPU/RAM Optimizer|HyperBalance|Process Analyzer|Background Apps|Startup Manager|Cleanup|Storage|Network Tools|Network Booster|DNS & Latency Tools|Network Optimization|GPU Center|Hardware Vendor Center|Driver Recommendation|Driver & Update Center|Overlay Conflict Detector|RGB Software Detector|Game Library|Game Profiles|Gaming Booster|Gaming Essentials|Streaming Center|Creator Mode|Advanced Mic Mixer|Webcam Studio|Camera Tracking|Privacy Center|Security & Health|System Reality Guard|LCD Performance Guard|Defender Scan Guard|CPU Turbo Diagnostic|MSI Safe Optimizer|Security Reality Audit|Protected Apps|Apps Manager|App Uninstaller|Tweaks Center|Advanced Tweaks|Windows Features|Windows Services|Update Control|Repair Tools|Power Optimization|Visual Effects|Restore & Backup|Restore Point Manager|Reports|Performance History|Performance Report|Scheduled Automation|Task & Rule System|Utilities Tools|Feature Audit|Master Test Engine|Feature Audit Matrix|Plugin Marketplace|Cloud Sync & License Boundary|Release Readiness|Benchmark Lab|Knowledge Base|App Settings|About App|Default Fallback'''.split('|')
 target_names='''Dashboard|Smart Scan|HyperBoost Score|AI Assistant|AI Assistant|AI Provider Center|One Click Boost|Auto Gaming Mode|Performance Profiles|CPU Optimization|Smart Memory Guard|Process & Task Manager|Process & Task Manager|Startup Manager|Cleanup Center|Storage Center|Network Center|Network Profiles|DNS & Latency|Network Profiles|GPU Center|Hardware Vendor Center|Driver Health|Driver Health|Overlay Conflict Detector|RGB Software Detector|Game Library|Per-Game Profiles|Game Boost Engine|Game Boost Engine|Streaming Center|Streaming Center|Audio & DJ Performance|Webcam Diagnostics|Webcam Diagnostics|Privacy Center|Security Health|Trust Center|LCD Performance Guard|Security Health|CPU Turbo Diagnostics|MSI Safe Optimizer|Security Health|Trust Center|Debloat Center|Debloat Center|Safe Tweak Library|Advanced Tweaks|Windows Optimization|Windows Services|Windows Update|Repair & Troubleshooting|Power Optimization|Windows Optimization|Backup Snapshot Center|Backup Snapshot Center|Reports Center|Before / After Report|Before / After Report|Scheduled Automation|Task & Rule System|Device Manager|Test Center|Test Center|Test Center|Plugin Manager|License Center|Application Health|Benchmark Center|Knowledge Base|Settings|About HyperBoostX|Application Health'''.split('|')
-assert len(legacy_names)==73 and len(target_names)==73
 name_to_id={m['name']:m['id'] for m in mods}
-legacy=[]
-review_list={'NVIDIA Copilot','Advanced Mic Mixer','Camera Tracking','System Reality Guard','Defender Scan Guard','Security Reality Audit','Protected Apps','Apps Manager','App Uninstaller','Cloud Sync & License Boundary','Plugin Marketplace','Creator Mode','HyperBalance','Performance Boost','Restore Point Manager'}
-limited_routes=set()
 for m in mods:
   m['status']='Ready'
   m['honestStatus']='TARGET_FULL_WORKFLOW'
   m['supportNote']='Target product surface: complete workflow with native provider, action preview, verification, recovery, and rollback.'
-for name,target in zip(legacy_names,target_names):
-  assert target in name_to_id,target
-  legacy.append({'source':name,'target':target,'moduleId':name_to_id[target],'review':name in review_list})
 runtime={
-  'status':'TARGET COMPLETE STANDALONE EDITION',
-  'targetProduct':True,
-  'productGate':{'status':'TARGET READY','checks':'All product surfaces represented in the prototype'},
-  'environmentGate':{'status':'NOT SHOWN IN TARGET UI','openBlockers':0},
-  'routes':{'total':73,'implemented':73,'limited':0,'unsupported':0},
-  'subfeatures':{'total':371,'implemented':371,'limited':0,'unsupported':0,'navigationItems':444},
-  'actions':{'registered':606,'actionEngineRoutes':73,'actionableRoutes':73,'rollbackRoutes':73},
+  'product':'COMPLETE STANDALONE EDITION',
+  'modules':73,
+  'capabilities':371,
+  'workflows':73,
+  'recoveryFlows':73,
+  'navigationItems':444,
   'backend':{'allowlistedScripts':'Full feature surface','scriptRuntime':'Bounded native runtime','worker':'Authenticated privileged worker','storage':'Transactional local journal + recovery'},
   'architecture':['WPF Shell / MVVM','Core: contracts, Safety Guard, journal and rollback','Windows: native providers and bounded adapters','Worker: elevated-only typed ActionId dispatch','CLI: diagnostics and recovery reuse the same runtime'],
-  'blockers':[]
+  'safety':'Always on'
 }
-obj={'version':'3.0.0-target-complete-prototype','sourceBaseline':'HyperBoostX V3 Complete Standalone Edition target architecture','sourceDocumentedActions':606,'demoOnly':True,'runtime':runtime,'modules':mods,'legacy':legacy}
+obj={'version':'3.0.0-target-complete-prototype','product':'HyperBoostX V3 Complete Standalone Edition','demoOnly':True,'runtime':runtime,'modules':mods}
 (root/'catalog.json').write_text(json.dumps(obj,indent=2,ensure_ascii=False),encoding='utf-8')
 (root/'catalog.js').write_text('window.HBX_DATA = '+json.dumps(obj,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
-print('Modules',len(mods),'Historical',len(legacy),'Groups',len(set(m['group'] for m in mods)))
+print('Modules',len(mods),'Capabilities',sum(len(m['features']) for m in mods),'Groups',len(set(m['group'] for m in mods)))

@@ -8,7 +8,7 @@ Use `https://jxxzy.github.io/hyperboostx-v3-prototype/` as the visual and intera
 
 - Present HyperBoostX V3 as a complete, polished Windows optimization command center.
 - All 73 modules must appear as ready product surfaces in the target experience.
-- Do not expose `61 Implemented / 12 Limited`, open blockers, release-gate failures, or unfinished-work language in the product UI.
+- Do not expose engineering counters, blocker registers, release-gate language, or unfinished-work language in the product UI.
 - Keep one small, clear browser-preview disclosure: the prototype itself does not mutate Windows.
 - Preserve the NEXORAID / HyperBoostX / MR.4NONY visual identity: dark cyber workspace, mint accent, cyan secondary accent, restrained amber warnings, compact typography, responsive sidebar.
 
@@ -23,8 +23,8 @@ Use `https://jxxzy.github.io/hyperboostx-v3-prototype/` as the visual and intera
    - Resource activity chart and recent activity stream.
    - Quick command center.
    - Product architecture and Safety Guard explanation.
-   - Complete feature map: 73 modules, 371 capabilities, 606 legacy actions, rollback-first experience.
-4. Every route has a consistent page header, full-feature badge, capability grid, workflow tab, legacy crosswalk, evidence/history tab, Safety Guard panel, Feature Contract panel, and primary action.
+   - Complete feature map: 73 modules, 371 capabilities, complete workflows, and rollback-first experience.
+4. Every route has a consistent page header, full-feature badge, capability grid, workflow tab, evidence/history tab, Safety Guard panel, Product Contract panel, and primary action.
 
 ## Target interaction model
 
@@ -62,7 +62,7 @@ Keep the complete 14-group information architecture:
 - Reports & Tests
 - Tools & Settings
 
-All route names and legacy crosswalk names in `data/catalog.json` are canonical UI content. Do not remove or rename them without updating the crosswalk.
+All route names in `data/catalog.json` are canonical UI content. Keep the route names stable while the desktop application is being built.
 
 ## Architecture mapping for implementation
 
@@ -76,7 +76,7 @@ All route names and legacy crosswalk names in `data/catalog.json` are canonical 
 ## Visual rules
 
 - Use the existing dark/light design system and responsive breakpoints.
-- Keep the sidebar dense but readable; use status dots only for product readiness, never for current unfinished-work reporting.
+- Keep the sidebar dense but readable; use status dots only as a calm product affordance, never as an engineering report.
 - Prefer open workspace panels, strong typography, compact cards, and clear action hierarchy.
 - Use mint for ready/positive states, cyan for information, amber for user attention, and red only for destructive/error states.
 - Do not add a dashboard full of blocker counts, release-gate audit cards, or “qualification pending” labels.
@@ -89,6 +89,6 @@ All route names and legacy crosswalk names in `data/catalog.json` are canonical 
 - Favorite, theme, mode, tab, search, profile, game, report, and modal interactions work.
 - Dashboard actions navigate to the correct route.
 - Action preview modal shows the complete lifecycle and Safety Guard.
-- Legacy crosswalk remains searchable and exportable.
+- Complete module catalog remains searchable and exportable.
 - Browser preview never mutates Windows and never presents simulated data as host evidence.
 - The rendered UI matches the prototype’s hierarchy, spacing, colors, typography, and interaction language.

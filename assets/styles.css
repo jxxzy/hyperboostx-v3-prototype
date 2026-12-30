@@ -55,3 +55,8 @@ html[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--bg2:#e8eff8;--sidebar
 /* Sidebar dismissal is only visible on smaller screens. */
 .sidebar .sidebar-close{display:none}
 @media(max-width:950px){.sidebar .sidebar-close{display:grid}}
+
+/* Complete product link in the sidebar. */
+.product-link{border:1px solid var(--border);width:100%;padding:11px 10px;background:var(--surface);border-radius:10px;display:flex;align-items:center;gap:9px;text-align:left;color:var(--text)}
+.product-link>span:nth-child(2){flex:1;display:grid;gap:3px}.product-link strong{font-size:11px}.product-link small{font-size:10px;color:var(--mute)}
+.product-dot{border-radius:7px;padding:6px;background:var(--soft);color:var(--accent);font-size:15px}
