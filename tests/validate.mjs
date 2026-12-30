@@ -10,5 +10,14 @@ for(const x of data.legacy)assert(data.modules.some(m=>m.id===x.moduleId&&m.name
 for(const m of data.modules)assert(m.name&&m.description&&m.kind&&m.features.length>=4,`Incomplete module ${m.id}`);
 assert.equal(data.demoOnly,true);
 assert.equal(data.sourceDocumentedActions,606);
+assert.equal(data.version,'3.0.0-native-aligned-preview');
+assert.deepEqual(data.runtime.routes,{total:73,implemented:61,limited:12,unsupported:0});
+assert.deepEqual(data.runtime.subfeatures,{total:371,implemented:309,limited:62,unsupported:0,navigationItems:444});
+assert.deepEqual(data.runtime.actions,{registered:70,currentUser:61,elevatedWorker:9,actionEngineRoutes:37,actionableRoutes:42,rollbackRoutes:42});
+assert.equal(data.runtime.productGate.status,'PASS');
+assert.equal(data.runtime.environmentGate.status,'PENDING');
+assert.equal(data.runtime.blockers.length,5);
+assert.equal(data.modules.filter(m=>m.status==='Limited').length,12);
+assert.equal(data.modules.filter(m=>m.status==='Implemented').length,61);
 for(const p of ['index.html','data/catalog.js','assets/styles.css','assets/app.js'])assert(fs.statSync(path.join(root,p)).size>100);
-console.log('PASS: 73 modules, 14 groups, 73 historical mappings, source reference 606 actions, no fake app completion.');
+console.log('PASS: 73 routes, 61 implemented, 12 limited, 70 ActionIds, 5 external blockers, native-aligned preview metadata.');

@@ -1,8 +1,80 @@
 {
-  "version": "3.0.0-unified-prototype",
-  "sourceBaseline": "jxxzy/HyperBoostX v2.10.0",
+  "version": "3.0.0-native-aligned-preview",
+  "sourceBaseline": "jxxzy/HyperBoostX v3 native repository",
   "sourceDocumentedActions": 606,
   "demoOnly": true,
+  "runtime": {
+    "status": "CORE FUNCTIONALLY COMPLETE — ENVIRONMENT QUALIFICATION PENDING",
+    "productGate": {
+      "status": "PASS",
+      "checks": "24/24 strict automated checks"
+    },
+    "environmentGate": {
+      "status": "PENDING",
+      "openBlockers": 5
+    },
+    "routes": {
+      "total": 73,
+      "implemented": 61,
+      "limited": 12,
+      "unsupported": 0
+    },
+    "subfeatures": {
+      "total": 371,
+      "implemented": 309,
+      "limited": 62,
+      "unsupported": 0,
+      "navigationItems": 444
+    },
+    "actions": {
+      "registered": 70,
+      "currentUser": 61,
+      "elevatedWorker": 9,
+      "actionEngineRoutes": 37,
+      "actionableRoutes": 42,
+      "rollbackRoutes": 42
+    },
+    "backend": {
+      "allowlistedScripts": 61,
+      "scriptRuntime": "PowerShell 5.1",
+      "worker": "Authenticated named-pipe IPC",
+      "storage": "SQLite + DPAPI-protected intent/journal"
+    },
+    "architecture": [
+      "WPF Shell / MVVM",
+      "Core: contracts, Safety Guard, journal and rollback",
+      "Windows: native providers and bounded adapters",
+      "Worker: elevated-only typed ActionId dispatch",
+      "CLI: diagnostics and recovery reuse the same runtime"
+    ],
+    "blockers": [
+      {
+        "id": "BLK-SIGN-001",
+        "title": "Production Authenticode signing",
+        "short": "Publisher certificate pending"
+      },
+      {
+        "id": "BLK-ETW-002",
+        "title": "Elevated live-game DXGI / PresentMon qualification",
+        "short": "Real DirectX capture pending"
+      },
+      {
+        "id": "BLK-VM-003",
+        "title": "Clean Windows VM installer and recovery qualification",
+        "short": "Disposable VM run pending"
+      },
+      {
+        "id": "BLK-HW-004",
+        "title": "AMD, Intel Arc and laptop hardware matrix",
+        "short": "Physical devices pending"
+      },
+      {
+        "id": "BLK-SOAK-005",
+        "title": "24–72 hour continuous soak",
+        "short": "Long-run evidence pending"
+      }
+    ]
+  },
   "modules": [
     {
       "id": "dashboard",
@@ -15,7 +87,10 @@
         "GPU load",
         "Memory pressure",
         "Storage health"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "smart-scan",
@@ -30,7 +105,10 @@
         "Hardware scan",
         "Privacy scan",
         "Driver scan"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "one-click-boost",
@@ -44,7 +122,10 @@
         "Low-End Boost",
         "Creator Boost",
         "Custom Boost"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "hyperboost-score",
@@ -59,7 +140,10 @@
         "Storage readiness",
         "Network readiness",
         "Reliability"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "activity-notifications",
@@ -72,7 +156,10 @@
         "Alerts",
         "Pending restart",
         "System notices"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "ai-assistant",
@@ -85,7 +172,10 @@
         "Game recommendations",
         "Hardware upgrades",
         "Explain results"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "ai-provider-center",
@@ -98,7 +188,10 @@
         "NVIDIA BYOK",
         "Model discovery",
         "Managed gateway"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "gpu-ai-assistant",
@@ -111,7 +204,10 @@
         "Driver health",
         "VRAM pressure",
         "Graphics recommendations"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "performance-profiles",
@@ -130,7 +226,10 @@
         "High-End PC",
         "Laptop Battery",
         "Expert Custom"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "safe-tweak-library",
@@ -148,7 +247,10 @@
         "Privacy",
         "Storage",
         "Repair"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "advanced-tweaks",
@@ -161,7 +263,10 @@
         "Compatibility",
         "Conflicts",
         "Backups"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "cpu-optimization",
@@ -175,7 +280,10 @@
         "Priority",
         "Affinity",
         "Power policies"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "cpu-turbo-diagnostics",
@@ -188,7 +296,10 @@
         "Power policy",
         "Thermal limits",
         "Turbo indicators"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "smart-memory-guard",
@@ -202,7 +313,10 @@
         "Commit charge",
         "Notifications",
         "Cooldown"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "power-optimization",
@@ -216,7 +330,10 @@
         "Processor policy",
         "Sleep",
         "Restore"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "hardware-tuner",
@@ -229,7 +346,10 @@
         "GPU preference",
         "Device power",
         "Thermal awareness"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "game-boost-engine",
@@ -244,7 +364,10 @@
         "Overlay",
         "Background apps",
         "Session restore"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "game-library",
@@ -260,7 +383,10 @@
         "Steam",
         "Epic games",
         "Manual game"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "per-game-profiles",
@@ -275,7 +401,10 @@
         "Import",
         "Export",
         "History"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "auto-gaming-mode",
@@ -288,7 +417,10 @@
         "Profile conflict",
         "Session exclusions",
         "Recovery"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "fps-frame-time",
@@ -302,7 +434,10 @@
         "1% low",
         "0.1% low",
         "Session history"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "stutter-analyzer",
@@ -316,7 +451,10 @@
         "CPU load",
         "Disk I/O",
         "Thermal data"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "overlay-conflict-detector",
@@ -331,7 +469,10 @@
         "AMD",
         "RTSS",
         "Xbox Game Bar"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "hardware-inventory",
@@ -346,7 +487,10 @@
         "RAM",
         "Storage",
         "BIOS read-only"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "gpu-center",
@@ -361,7 +505,10 @@
         "Hybrid graphics",
         "Driver",
         "VRAM"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "hardware-vendor-center",
@@ -376,7 +523,10 @@
         "MSI",
         "ASUS",
         "Other vendors"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "driver-health",
@@ -392,7 +542,10 @@
         "Wi-Fi",
         "Bluetooth",
         "USB"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "device-manager",
@@ -407,7 +560,10 @@
         "Bluetooth",
         "Display",
         "Audio"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "rgb-software-detector",
@@ -421,7 +577,10 @@
         "OpenRGB",
         "iCUE",
         "Armoury Crate"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "msi-safe-optimizer",
@@ -434,7 +593,10 @@
         "Mystic Light",
         "Service dependencies",
         "Exclusions"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "laptop-battery",
@@ -448,7 +610,10 @@
         "Power source",
         "Health",
         "Energy profile"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "windows-optimization",
@@ -462,7 +627,10 @@
         "Explorer",
         "Storage Sense",
         "Search indexing"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "startup-manager",
@@ -475,7 +643,10 @@
         "Registry entries",
         "App startup",
         "Restore"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "boot-optimizer",
@@ -488,7 +659,10 @@
         "Startup impact",
         "Service dependencies",
         "Boot history"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "app-load-optimizer",
@@ -501,7 +675,10 @@
         "Launch timing",
         "Background load",
         "History"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "process-task-manager",
@@ -515,7 +692,10 @@
         "Process tree",
         "Priority",
         "Protected processes"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "windows-services",
@@ -529,7 +709,10 @@
         "Dependencies",
         "Protection",
         "Restore"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "scheduled-tasks",
@@ -543,7 +726,10 @@
         "Last result",
         "Backup",
         "Restore"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "debloat-center",
@@ -557,7 +743,10 @@
         "Dependencies",
         "Exclusions",
         "Uninstall preview"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "windows-update",
@@ -570,7 +759,10 @@
         "Pending updates",
         "Restart status",
         "Troubleshooting"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "repair-troubleshooting",
@@ -584,7 +776,10 @@
         "Disk diagnostics",
         "Update diagnostics",
         "Event logs"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "storage-center",
@@ -599,7 +794,10 @@
         "Volumes",
         "SMART",
         "TRIM"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "cleanup-center",
@@ -613,7 +811,10 @@
         "Recycle Bin",
         "Crash dumps",
         "Shader cache"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "duplicate-large-files",
@@ -626,7 +827,10 @@
         "Duplicate groups",
         "Large files",
         "Exclusions"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "drive-optimization",
@@ -640,7 +844,10 @@
         "Optimize drives",
         "Schedule",
         "Health"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "network-center",
@@ -654,7 +861,10 @@
         "Link speed",
         "Wi-Fi",
         "Traffic"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "dns-latency",
@@ -668,7 +878,10 @@
         "Loss",
         "DNS response",
         "Resolver selection"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "network-profiles",
@@ -681,7 +894,10 @@
         "Gaming diagnostics",
         "DNS policy",
         "Restore"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "streaming-center",
@@ -696,7 +912,10 @@
         "AMF",
         "Quick Sync",
         "CPU encoder"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "audio-dj-performance",
@@ -712,7 +931,10 @@
         "Advanced Mic Mixer",
         "Voicemeeter",
         "USB audio"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "webcam-diagnostics",
@@ -726,7 +948,10 @@
         "Driver status",
         "Permissions",
         "Camera tracking"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "privacy-center",
@@ -739,7 +964,10 @@
         "App permissions",
         "Data export",
         "Data deletion"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "security-health",
@@ -754,7 +982,10 @@
         "Secure Boot",
         "Update health",
         "Defender Scan Guard"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "lcd-performance-guard",
@@ -767,7 +998,10 @@
         "Gaming guard",
         "Thresholds",
         "Fan and pump exclusions"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "trust-center",
@@ -782,7 +1016,10 @@
         "Data sharing",
         "System Reality Guard",
         "Protected Apps"
-      ]
+      ],
+      "status": "Limited",
+      "honestStatus": "EXTERNAL_QUALIFICATION_REQUIRED",
+      "supportNote": "Native contract is bound; external, elevation, or hardware qualification remains pending."
     },
     {
       "id": "scheduled-automation",
@@ -796,7 +1033,10 @@
         "Reminders",
         "Pause",
         "Emergency stop"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "task-rule-system",
@@ -810,7 +1050,10 @@
         "Approved actions",
         "Cooldown",
         "History"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "backup-snapshot-center",
@@ -825,7 +1068,10 @@
         "Startup",
         "Network",
         "Restore point"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "restore-rollback",
@@ -839,7 +1085,10 @@
         "Profile rollback",
         "Conflict",
         "History"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "emergency-recovery",
@@ -852,7 +1101,10 @@
         "Safe startup",
         "Disable automation",
         "Export diagnostics"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "benchmark-center",
@@ -867,7 +1119,10 @@
         "Boot",
         "FPS",
         "Network"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "before-after-report",
@@ -882,7 +1137,10 @@
         "FPS",
         "Frame time",
         "Reclaimed space"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "research-mode",
@@ -896,7 +1154,10 @@
         "C SSD upgrade",
         "D RAM upgrade",
         "Run history"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "reports-center",
@@ -911,7 +1172,10 @@
         "Network",
         "Benchmark",
         "Action history"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "test-center",
@@ -928,7 +1192,10 @@
         "Runtime",
         "AI",
         "Webhook"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "application-health",
@@ -942,7 +1209,10 @@
         "Database",
         "File integrity",
         "Recovery"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "plugin-manager",
@@ -955,7 +1225,10 @@
         "Compatibility",
         "Permissions",
         "Activity"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "discord-webhook",
@@ -969,7 +1242,10 @@
         "Rate limit",
         "Categories",
         "Local fallback"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "license-center",
@@ -982,7 +1258,10 @@
         "Third-party licenses",
         "Local state",
         "Privacy"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "update-center",
@@ -995,7 +1274,10 @@
         "Trusted source",
         "Integrity",
         "Update history"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "knowledge-base",
@@ -1008,7 +1290,10 @@
         "Optimizing safely",
         "Troubleshooting",
         "Recovery"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "settings",
@@ -1022,7 +1307,10 @@
         "User mode",
         "Monitoring",
         "Privacy"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     },
     {
       "id": "about-hyperboostx",
@@ -1035,7 +1323,10 @@
         "NEXORAID",
         "MR.4NONY",
         "Third-party acknowledgements"
-      ]
+      ],
+      "status": "Implemented",
+      "honestStatus": "NATIVE_CONTRACT_BOUND",
+      "supportNote": "Native provider or reversible action contract is bound; availability is reported at runtime."
     }
   ],
   "legacy": [

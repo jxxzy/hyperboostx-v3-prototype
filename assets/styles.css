@@ -7,6 +7,46 @@ html[data-theme="light"]{color-scheme:light;--bg:#f3f6fb;--bg2:#e8eff8;--sidebar
 @media(max-width:400px){.metric-card{padding:12px}.metric-value{font-size:25px}.feature-grid{grid-template-columns:1fr}.quick-tile{min-height:105px}.search-trigger kbd{display:none}.demo-banner{font-size:9px}.topbar-right .mode-switch{width:74px}.hero-actions .btn{flex:1}.page-header h1{font-size:27px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 
+/* Native-aligned contract surfaces */
+.nav-status-dot{width:6px;height:6px;border-radius:50%;flex:0 0 auto;box-shadow:0 0 0 3px var(--soft)}
+.nav-status-dot.implemented{background:var(--accent)}
+.nav-status-dot.limited{background:var(--orange);box-shadow:0 0 0 3px rgba(239,175,92,.1)}
+.architecture-hero{background:radial-gradient(circle at 86% 17%,rgba(56,192,186,.2),transparent 34%),radial-gradient(circle at 100% 110%,rgba(213,145,70,.15),transparent 40%),linear-gradient(116deg,var(--surface),var(--bg2))}
+.architecture-hero .eyebrow{max-width:620px;line-height:1.45}
+.contract-metric .metric-value{font-size:29px}
+.metric-rule{height:5px;background:var(--surface3);border-radius:12px;overflow:hidden;margin-top:15px}
+.metric-rule span{display:block;height:100%;border-radius:12px;background:linear-gradient(90deg,var(--accent),var(--cyan))}
+.architecture-stack{display:grid;gap:7px}
+.architecture-layer{display:flex;align-items:center;gap:10px;padding:11px 10px;border:1px solid var(--border);background:var(--surface2);border-radius:9px}
+.architecture-layer>div{flex:1;min-width:0;display:grid;gap:3px}
+.architecture-layer strong{font-size:11px}
+.architecture-layer small{font-size:9px;color:var(--mute);line-height:1.45}
+.layer-index{font:800 10px ui-monospace,Consolas,monospace;color:var(--accent);width:23px}
+.gate-list{display:grid;gap:8px;margin-bottom:14px}
+.gate-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 11px;border:1px solid var(--border);background:var(--surface2);border-radius:9px;font-size:10px}
+.gate-row span{display:flex;align-items:center;gap:8px;color:var(--sub)}
+.gate-row strong{font-size:10px;color:var(--accent);white-space:nowrap}
+.gate-row strong.warn{color:var(--orange)}
+.gate-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.gate-dot.pending{background:var(--orange);box-shadow:0 0 0 3px rgba(239,175,92,.1)}
+.gate-dot.pass{background:var(--accent);box-shadow:0 0 0 3px var(--soft)}
+.blocker-summary{display:grid;gap:5px;margin:11px 0 14px;padding:12px;border:1px solid rgba(239,175,92,.23);border-radius:9px;background:rgba(239,175,92,.06)}
+.blocker-summary strong{font-size:11px;color:var(--orange)}
+.blocker-summary small{font-size:10px;color:var(--mute);line-height:1.55}
+.quick-status{display:block;margin-top:9px;font-size:8px;font-weight:800;letter-spacing:.35px}
+.quick-status.implemented,.implemented-text{color:var(--accent)}
+.quick-status.limited,.limited-text{color:var(--orange)}
+.contract-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:15px}
+.contract-strip>div{display:grid;gap:5px;padding:11px;background:var(--surface2);border:1px solid var(--border);border-radius:8px}
+.contract-strip small{color:var(--mute);font-size:9px;letter-spacing:.6px}
+.contract-strip strong{font-size:10px;line-height:1.35}
+.blocker-list{display:grid;gap:8px}
+.blocker-row{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--border);border-radius:9px;background:var(--surface2)}
+.blocker-row>div{flex:1;min-width:0;display:grid;gap:4px}
+.blocker-row strong{font-size:10px;line-height:1.4}
+.blocker-row small{font-size:9px;color:var(--mute)}
+@media(max-width:700px){.contract-strip{grid-template-columns:1fr}.architecture-layer small{display:none}.architecture-hero .eyebrow{font-size:8px}.blocker-row{align-items:flex-start}.blocker-row .pill{margin-left:auto}}
+
 /* Sidebar dismissal is only visible on smaller screens. */
 .sidebar .sidebar-close{display:none}
 @media(max-width:950px){.sidebar .sidebar-close{display:grid}}

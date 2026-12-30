@@ -1,8 +1,16 @@
-# HyperBoostX V3 — Unified Full Edition (Interactive Prototype)
+# HyperBoostX V3 — Native-Aligned UI Preview
 
-**Status: browser-only interactive design prototype. NOT a native Windows optimizer.**
+**Status: browser-only UI preview aligned to the current native repository contract.** The page does not call Windows APIs, start the elevated Worker, or mutate the host.
 
-Dibuat sebagai spesifikasi UI/UX V3 terbaru yang mempertahankan keterlacakan nama fitur HyperBoostX V1–V2, bukan sebagai klaim seluruh fungsi Windows telah selesai dibuat.
+Dibuat sebagai spesifikasi UI/UX V3 terbaru yang mengikuti shell WPF/MVVM, typed Core, native Windows providers, authenticated Worker IPC, CLI recovery, 70 registered ActionId, Safety Guard, evidence, rollback, serta two-gate release model.
+
+Snapshot arsitektur yang ditampilkan:
+
+- 73 route: 61 `Implemented`, 12 `Limited`, 0 `Unsupported`.
+- 371 subfeature / 444 navigation items: 309 `Implemented`, 62 `Limited`.
+- 70 ActionId: 61 current-user dan 9 elevated-only Worker.
+- 42 actionable route dengan preview, verification, dan rollback.
+- Product Functional Gate `PASS`; Environment Qualification `PENDING` dengan 5 blocker eksternal.
 
 ## Open & deploy
 
@@ -11,14 +19,14 @@ Dibuat sebagai spesifikasi UI/UX V3 terbaru yang mempertahankan keterlacakan nam
 - **Development server:** jalankan `python -m http.server 8080` di folder ini, buka `http://localhost:8080`.
 - **Versi satu file:** gunakan `HyperBoostX-V3-Unified-Standalone.html` (diberikan terpisah) untuk pratinjau tanpa folder tambahan.
 
-## Isi prototipe
+## Isi preview
 
 - 73 modul V3 dikelompokkan dalam 14 kelompok navigasi.
 - 73 nama menu V2 dari `docs/UI_ACTION_MAP_v2.10.0.md` dipetakan secara eksplisit ke modul V3 lewat `data/catalog.json`.
-- Tombol fitur membuka penjelasan dan review simulasi, bukan perubahan PC.
+- Tombol fitur membuka feature contract, lifecycle action, dan blocker boundary; tidak mengubah PC dari browser.
 - Katalog fitur dapat dicari dengan Ctrl+K / ⌘K; pencarian juga mengindeks nama menu V2.
 - Dark/light mode, favorit, draft profil, daftar game demo, skenario contoh, catatan aksi simulasi, serta ekspor JSON.
-- Dashboard & chart berlabel demo; tidak mengklaim membaca CPU/GPU nyata.
+- Dashboard menampilkan health registry, architecture surfaces, release gates, dan status route; tidak mengarang telemetry host.
 - Simulasi alur approve dan kriteria Safety Guard. AI Assistant menggunakan jawaban aturan sederhana lokal dan tidak terhubung ke model AI.
 - Research Mode A/B/C/D mempertahankan skema penelitian satu PC, tanpa mengarang hasil.
 - Responsif untuk desktop dan mobile; tidak memerlukan library online.
@@ -32,25 +40,25 @@ Dibuat sebagai spesifikasi UI/UX V3 terbaru yang mempertahankan keterlacakan nam
 
 Dokumentasi V2 menyebut **73 menu dan 606 aksi**. Keduanya adalah *source reference*, bukan hasil verifikasi runtime dari prototipe baru. `catalog.json` hanya memuat pemetaan tingkat menu, bukan 606 ActionId/endpoint historis. Untuk menjaga parity sesungguhnya, developer harus mengimpor, memetakan, mengimplementasikan, dan menguji tiap aksi V2, termasuk fungsi dari V1 yang tidak terwadahi pada V2 akhir.
 
-## Langkah selanjutnya menuju aplikasi native
+## Arsitektur native yang direpresentasikan
 
-1. Jadikan `data/catalog.json` dan data dokumentasi action map V2 sebagai kandidat registry canonical.
-2. Audit parity **per kemampuan** (bukan hanya kesamaan nama): input, hasil, preview, permission, mutasi, restore, dan evidence.
-3. Implementasikan shell WPF/WinUI native dengan isi halaman sesuai prototype; jangan menggunakan preview browser untuk mengubah Windows.
-4. Buat backend .NET/Python yang berkomunikasi melalui IPC dengan worker berhak akses minimum, allowlisted ActionIds, signed manifests, typed parameters, dan Safety Guard.
-5. Tes pada Windows 10/11, admin/non-admin, offline/unsupported, hardware low-end/high-end, crash/reboot, clean install/uninstall, termasuk rollback nyata.
-6. Rilis stable hanya setelah gate bukti native, installer, packaging, dan pemetaan fitur seluruhnya lulus. Jangan menandai fitur dummy/partial sebagai selesai.
+1. `HyperBoostX.App`: WPF presentation/MVVM shell dan 73 route binding.
+2. `HyperBoostX.Core`: typed feature contracts, ActionId registry, Safety Guard, journal, SQLite, DPAPI, evidence, dan rollback.
+3. `HyperBoostX.Windows`: native providers untuk telemetry, Registry, WMI/COM, Event Log, dan bounded handoffs.
+4. `HyperBoostX.Worker`: authenticated named-pipe IPC untuk 9 elevated-only ActionId; bukan arbitrary shell executor.
+5. `HyperBoostX.Cli`: diagnostics dan recovery yang memakai runtime yang sama.
+6. Final Stable hanya setelah lima external qualification blocker memiliki evidence yang benar-benar dijalankan.
 
 ## Struktur
 
 - `index.html` — app shell HTML.
 - `assets/styles.css` — design system, dark/light, desktop/mobile.
 - `assets/app.js` — route engine, state, modal, command search, demo features.
-- `data/catalog.json` — readable data modules dan crosswalk historis.
+- `data/catalog.json` — readable route catalog, native-aligned status, runtime architecture snapshot, dan crosswalk historis.
 - `data/catalog.js` — bentuk inline/global katalog, agar dapat dibuka via `file://`.
 - `data/build_data.py` — sumber katalog dan generator file data.
 - `tests/validate.mjs` — uji integritas dasar katalog.
 
 ## Keamanan dan privasi
 
-Teks demo dan daftar game/profil disimpan di localStorage browser. Jangan memasukkan password, API key, token webhook, atau informasi sensitif. JSON ekspor **selalu** mencantumkan `simulated: true` dan `realWindowsMeasurements: false`. Tidak ada API backend atau permintaan jaringan dari kode ini. Tombol `Simulasikan saja` hanya mencatat riwayat demo.
+Preferensi dan daftar game/profil disimpan di localStorage browser. Jangan memasukkan password, API key, token webhook, atau informasi sensitif. JSON ekspor **selalu** mencantumkan `browserPreview: true`, `simulated: true`, dan `realWindowsMeasurements: false`. Tidak ada API backend atau permintaan jaringan dari kode ini. Tombol preview hanya mencatat alur UI lokal.

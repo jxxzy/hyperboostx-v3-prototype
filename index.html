@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#07101d">
-  <meta name="description" content="HyperBoostX V3 Unified Full Edition — prototype interaktif dengan 73 modul baru dan penelusuran 73 menu V1–V2.">
-  <title>HyperBoostX V3 · Unified Prototype</title>
+  <meta name="description" content="HyperBoostX V3 — native-aligned UI preview dengan 73 route, 70 ActionId, Safety Guard, Worker IPC, dan release gates.">
+  <title>HyperBoostX V3 · Native-Aligned UI Preview</title>
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
@@ -21,7 +21,7 @@
       <nav id="nav" class="nav-scroll" aria-label="Daftar modul"></nav>
       <div class="sidebar-footer">
         <button class="legacy-link" data-action="open-legacy"><span class="legacy-dot">↗</span><span><strong>Legacy Preservation</strong><small>73 menu V1–V2 terpetakan</small></span><span>↗</span></button>
-        <div class="sidebar-status"><span class="status-pulse"></span><div><strong>Prototype / Demo</strong><small>Tidak mengubah Windows</small></div><span class="tiny-pill">LOCAL</span></div>
+        <div class="sidebar-status"><span class="status-pulse"></span><div><strong>Native-aligned UI</strong><small>WPF · Core · Worker · CLI</small></div><span class="tiny-pill">PREVIEW</span></div>
       </div>
     </aside>
     <div id="sidebar-backdrop" class="sidebar-backdrop" data-action="close-sidebar"></div>
@@ -29,16 +29,16 @@
       <header class="topbar">
         <div class="topbar-left"><button class="icon-btn mobile-menu" data-action="open-sidebar" aria-label="Buka navigasi">☰</button><div class="breadcrumb"><span>NEXORAID</span><span class="crumb-divider">/</span><strong id="breadcrumb-active">Command Center</strong></div></div>
         <div class="topbar-right">
-          <span class="top-demo-label"><span class="small-pulse"></span> SIMULATION ENVIRONMENT</span>
+          <span class="top-demo-label"><span class="small-pulse"></span> NATIVE-ALIGNED PREVIEW</span>
           <button class="icon-btn" data-action="open-command" title="Cari / Ctrl+K" aria-label="Cari">⌕</button>
           <button class="icon-btn" data-action="toggle-theme" title="Ganti tema" aria-label="Ganti tema"><span id="theme-icon">☀</span></button>
           <select id="mode-switch" class="mode-switch" aria-label="Mode pengguna"><option value="Beginner">Beginner</option><option value="Advanced">Advanced</option><option value="Expert">Expert</option></select>
           <span class="top-avatar" title="NEXORAID">NX</span>
         </div>
       </header>
-      <div class="demo-banner" role="status"><span class="demo-badge">DEMO MODE</span><span>Data perangkat, tes, dan aksi pada halaman ini adalah <b>simulasi interaktif</b>, bukan hasil pembacaan atau perubahan Windows yang nyata.</span><button data-action="show-about-demo" aria-label="Penjelasan mode demo">Pelajari batasan <span>↗</span></button></div>
+      <div class="demo-banner" role="status"><span class="demo-badge">UI PREVIEW</span><span>Browser ini menampilkan shell dan kontrak UI terbaru. Status route mengikuti registry native; Windows API, Worker IPC, dan mutasi sistem tidak dijalankan di browser.</span><button data-action="show-about-demo" aria-label="Penjelasan preview">Arsitektur &amp; gate <span>↗</span></button></div>
       <main id="main" class="main-content" tabindex="-1" aria-live="polite"></main>
-      <footer class="main-footer"><span>© NEXORAID · Developed by MR.4NONY</span><span>HYPERBOOSTX V3 · UNIFIED PROTOTYPE · BUILD 2026.11</span></footer>
+      <footer class="main-footer"><span>© NEXORAID · Developed by MR.4NONY</span><span>HYPERBOOSTX V3 · NATIVE-ALIGNED UI · BUILD 2026.12</span></footer>
     </div>
   </div>
   <div id="modal-root" class="modal-root" aria-live="polite"></div>
