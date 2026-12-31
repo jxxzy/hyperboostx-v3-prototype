@@ -4,9 +4,9 @@ This is the canonical frontend prototype brief for HyperBoostX V3 Complete Stand
 
 ## Prototype entry point
 
-Open [action-first.html](./action-first.html) for the new action-first shell. The existing [index.html](./index.html) remains the visual reference and demo catalog.
+Open [index.html](./index.html) as the canonical visual prototype. [action-first.html](./action-first.html) is an identical mirror entry, so there is only one visual language and no alternate shell.
 
-The new shell is designed to become the WPF shell:
+The canonical prototype shell is the design source for the WPF shell. The action contract is an implementation layer, not a replacement visual design:
 
 - 8 primary workspaces;
 - 14 internal navigation groups;
