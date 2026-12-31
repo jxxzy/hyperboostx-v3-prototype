@@ -92,3 +92,8 @@ All route names in `data/catalog.json` are canonical UI content. Keep the route 
 - Complete module catalog remains searchable and exportable.
 - Browser preview never mutates Windows and never presents simulated data as host evidence.
 - The rendered UI matches the prototype’s hierarchy, spacing, colors, typography, and interaction language.
+
+
+## Action-first prototype update
+
+The canonical new shell is [action-first.html](./action-first.html). Its route behavior is defined by [ACTION_FIRST_PROTOTYPE_SPEC.md](./ACTION_FIRST_PROTOTYPE_SPEC.md) and [data/action-first-contract.js](./data/action-first-contract.js). Use this shell when translating the frontend into WPF: every route has an explicit primary action, provider boundary, evidence output, lifecycle, and recovery policy.
