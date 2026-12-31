@@ -132,26 +132,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Core orchestration + native telemetry",
       "evidence": "health snapshot + action journal",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Application workspace"
     },
     {
@@ -165,26 +159,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Core orchestration + native telemetry",
       "evidence": "health snapshot + action journal",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -231,26 +219,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Core orchestration + native telemetry",
       "evidence": "health snapshot + action journal",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -264,26 +246,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Core orchestration + native telemetry",
       "evidence": "health snapshot + action journal",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -297,26 +273,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Local rules + provider registry",
       "evidence": "recommendation explanation + provider evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -330,26 +300,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Local rules + provider registry",
       "evidence": "recommendation explanation + provider evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -363,26 +327,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Local rules + provider registry",
       "evidence": "recommendation explanation + provider evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -693,26 +651,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Game discovery + session runtime",
       "evidence": "game session report + frame-time evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -792,26 +744,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Game discovery + session runtime",
       "evidence": "game session report + frame-time evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -825,26 +771,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Game discovery + session runtime",
       "evidence": "game session report + frame-time evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -858,26 +798,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Game discovery + session runtime",
       "evidence": "game session report + frame-time evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -891,26 +825,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -924,26 +852,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -957,26 +879,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -990,26 +906,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1023,26 +933,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1056,26 +960,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1089,26 +987,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1122,26 +1014,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "WMI/PDH/DXGI/NVML/ACPI providers",
       "evidence": "provider readings + hardware identity",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1221,26 +1107,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Registry/WMI/COM/Event Log + elevated Worker",
       "evidence": "configuration diff + Windows event evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Guarded mutation",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1254,26 +1134,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Registry/WMI/COM/Event Log + elevated Worker",
       "evidence": "configuration diff + Windows event evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Guarded mutation",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1419,26 +1293,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Registry/WMI/COM/Event Log + elevated Worker",
       "evidence": "configuration diff + Windows event evidence",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Guarded mutation",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -1723,7 +1591,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2106,26 +1974,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Benchmark/evidence/report engine",
       "evidence": "benchmark dataset + comparison report",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -2139,26 +2001,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Benchmark/evidence/report engine",
       "evidence": "benchmark dataset + comparison report",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -2172,26 +2028,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Benchmark/evidence/report engine",
       "evidence": "benchmark dataset + comparison report",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -2205,26 +2055,20 @@ window.HBX_ACTION_CONTRACT = {
       "provider": "Benchmark/evidence/report engine",
       "evidence": "benchmark dataset + comparison report",
       "controls": [
-        "Preview change",
-        "Consent",
-        "Backup snapshot",
-        "Apply",
-        "Verify",
-        "Rollback",
-        "Export evidence"
+        "Run analysis",
+        "Inspect result",
+        "Save evidence",
+        "Export report"
       ],
       "lifecycle": [
         "Discover",
         "Analyze",
-        "Preview",
-        "Consent",
-        "Backup",
-        "Apply",
+        "Run",
         "Verify",
-        "Recover"
+        "Save Evidence"
       ],
-      "rollback": true,
-      "risk": "Safe, typed, reversible",
+      "rollback": false,
+      "risk": "Bounded native analysis",
       "target": "Windows/user configuration or selected device scope"
     },
     {
@@ -2311,7 +2155,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2338,7 +2182,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2365,7 +2209,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2392,7 +2236,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2419,7 +2263,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2446,7 +2290,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
@@ -2473,7 +2317,7 @@ window.HBX_ACTION_CONTRACT = {
       ],
       "lifecycle": [
         "Discover",
-        "Analyze",
+        "Configure",
         "Run",
         "Verify",
         "Export"
