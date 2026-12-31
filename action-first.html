@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#07101d">
+  <meta name="description" content="HyperBoostX V3 Action-First Product Prototype">
+  <title>HyperBoostX V3 · Action-First Prototype</title>
+  <link rel="stylesheet" href="assets/action-first.css">
+</head>
+<body>
+  <div class="prototype-shell">
+    <header class="af-topbar">
+      <div class="af-brand">
+        <div class="af-logo">HX</div>
+        <div><strong>HyperBoost<span>X</span></strong><small>COMPLETE STANDALONE EDITION</small></div>
+      </div>
+      <div class="af-top-actions">
+        <span class="af-live"><i></i> PRODUCT PROTOTYPE</span>
+        <button class="af-ghost" data-af="toggle-theme" aria-label="Ganti tema">◐</button>
+        <button class="af-ghost" data-af="open-help">?</button>
+      </div>
+    </header>
+    <div class="af-preview-notice"><b>TARGET PRODUCT UI</b><span>Prototype acuan frontend. Tidak memanggil Windows API dan tidak mengubah sistem dari browser.</span><span class="af-key">Ctrl K</span></div>
+    <div class="af-layout">
+      <aside class="af-sidebar" aria-label="Workspaces">
+        <div class="af-side-title"><span>WORKSPACES</span><b id="af-route-count">73</b></div>
+        <div id="af-workspaces" class="af-workspaces"></div>
+        <div class="af-side-divider"></div>
+        <button class="af-all-btn" data-af="all-routes"><span>◫</span> All 73 menu <b>⌘</b></button>
+        <div class="af-side-foot"><span class="af-safe-dot"></span><div><b>Safety Guard</b><small>Preview · backup · verify · rollback</small></div></div>
+      </aside>
+      <main class="af-main">
+        <section id="af-dashboard" class="af-dashboard"></section>
+        <section id="af-route" class="af-route" hidden></section>
+      </main>
+    </div>
+  </div>
+  <div id="af-modal" class="af-modal-root" aria-live="polite"></div>
+  <div id="af-toast" class="af-toast-root" aria-live="polite"></div>
+  <script src="data/action-first-contract.js"></script>
+  <script src="assets/action-first.js"></script>
+</body>
+</html>
