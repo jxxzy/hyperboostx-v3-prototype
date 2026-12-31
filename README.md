@@ -12,9 +12,11 @@ Target product surface:
 - Semua workflow menggunakan preview, consent, backup, verify, dan rollback.
 
 
-## New action-first design
+## Action contract tanpa mengubah visual prototype
 
-Buka [`action-first.html`](./action-first.html) untuk prototipe acuan baru. Halaman ini memetakan 8 workspace utama, 14 kelompok internal, dan seluruh 73 menu ke kontrak aksi yang konkret. Setiap menu memiliki primary action, provider boundary, evidence, lifecycle, dan recovery policy.
+`index.html` tetap menjadi prototype visual kanonis. `action-first.html` adalah mirror identik agar tidak ada desain kedua yang berbeda. Kontrak aksi 73 menu disimpan terpisah untuk acuan implementasi native; kontrak ini menambah detail workflow tanpa mengganti layout, warna, sidebar, hero, kartu telemetry, chart, dan spacing prototype asli.
+
+Halaman prototype tetap memetakan 8 workspace utama, 14 kelompok internal, dan seluruh 73 menu ke kontrak aksi yang konkret. Setiap menu memiliki primary action, provider boundary, evidence, lifecycle, dan recovery policy.
 
 - `data/action-first-contract.js` — kontrak 73 route yang dapat dibaca frontend/native implementation.
 - `assets/action-first.css` — design system responsif untuk action-first shell.
