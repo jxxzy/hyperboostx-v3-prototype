@@ -11,6 +11,18 @@ Target product surface:
 - 73 workflow lengkap dengan jalur pemulihan yang jelas.
 - Semua workflow menggunakan preview, consent, backup, verify, dan rollback.
 
+
+## New action-first design
+
+Buka [`action-first.html`](./action-first.html) untuk prototipe acuan baru. Halaman ini memetakan 8 workspace utama, 14 kelompok internal, dan seluruh 73 menu ke kontrak aksi yang konkret. Setiap menu memiliki primary action, provider boundary, evidence, lifecycle, dan recovery policy.
+
+- `data/action-first-contract.js` — kontrak 73 route yang dapat dibaca frontend/native implementation.
+- `assets/action-first.css` — design system responsif untuk action-first shell.
+- `assets/action-first.js` — interaksi workspace, command palette, route detail, preview modal, dan theme.
+- `ACTION_FIRST_PROTOTYPE_SPEC.md` — aturan tampilan dan handoff ke WPF.
+
+Prototype browser ini tidak mengubah Windows. Tombol simulasi hanya menguji alur visual; aplikasi native wajib mengisi state aktual, typed ActionId, evidence, consent, verify, dan rollback.
+
 ## Open & deploy
 
 - **Offline langsung:** buka `index.html` lewat Chrome/Edge (double click). Semua file bersifat lokal, tanpa CDN.
