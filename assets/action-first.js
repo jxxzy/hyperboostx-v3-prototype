@@ -1,6 +1,6 @@
 (()=>{"use strict";
 const contract=window.HBX_ACTION_CONTRACT;if(!contract){document.body.textContent="Action contract tidak termuat.";return}
-const $=s=>document.querySelector(s),esc=v=>String(v==null?"":v).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",\"":"&quot;","\\":"&#39;"}[x]||x));
+const $=s=>document.querySelector(s),esc=v=>String(v==null?"":v).replace(/[&<>"']/g,x=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[x]||x));
 const routes=contract.routes||[],byId=new Map(routes.map(r=>[r.id,r]));
 const icons={"Command Center":"⌂","Optimize":"✦","Gaming":"◈","Hardware":"◉","Network":"⌁","Storage & Cleanup":"▣","Privacy, Startup & System":"◌","Creator, Recovery & Settings":"◆"};
 const meta={"Command Center":"Lihat kondisi PC dan mulai workflow yang tepat.","Optimize":"Ubah kebijakan performa dengan batas keamanan jelas.","Gaming":"Siapkan sesi game, ukur frame time, dan pulihkan.","Hardware":"Pahami identitas perangkat, driver, sensor, dan daya.","Network":"Ukur konektivitas dan terapkan profil network.","Storage & Cleanup":"Pulihkan ruang tanpa menyentuh file sistem terlindungi.","Privacy, Startup & System":"Kontrol perilaku Windows dengan default terlindungi.","Creator, Recovery & Settings":"Buat evidence, pulihkan perubahan, dan atur aplikasi."};
