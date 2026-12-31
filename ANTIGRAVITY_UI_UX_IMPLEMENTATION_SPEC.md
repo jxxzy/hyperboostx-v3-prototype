@@ -96,4 +96,4 @@ All route names in `data/catalog.json` are canonical UI content. Keep the route 
 
 ## Action-first prototype update
 
-The canonical new shell is [action-first.html](./action-first.html). Its route behavior is defined by [ACTION_FIRST_PROTOTYPE_SPEC.md](./ACTION_FIRST_PROTOTYPE_SPEC.md) and [data/action-first-contract.js](./data/action-first-contract.js). Use this shell when translating the frontend into WPF: every route has an explicit primary action, provider boundary, evidence output, lifecycle, and recovery policy.
+The canonical visual shell remains [index.html](./index.html); [action-first.html](./action-first.html) mirrors it exactly. Route behavior is defined by [ACTION_FIRST_PROTOTYPE_SPEC.md](./ACTION_FIRST_PROTOTYPE_SPEC.md) and [data/action-first-contract.js](./data/action-first-contract.js). Use the existing shell when translating the frontend into WPF, and use the contract only to fill each route with explicit primary action, provider boundary, evidence output, lifecycle, and recovery policy.
